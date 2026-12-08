@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Oct  6 11:16:56 2026
+# Process ID         : 15444
+# Current directory  : C:/projects/CryptoUSB/CryptoUSB.runs/impl_1
+# Command line       : vivado.exe -log hsm_top_artix7.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source hsm_top_artix7.tcl -notrace
+# Log file           : C:/projects/CryptoUSB/CryptoUSB.runs/impl_1/hsm_top_artix7.vdi
+# Journal file       : C:/projects/CryptoUSB/CryptoUSB.runs/impl_1\vivado.jou
+# Running On         : loqed
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 7 250 w/ Radeon 780M Graphics        
+# CPU Frequency      : 3294 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 16435 MB
+# Swap memory        : 6710 MB
+# Total Virtual      : 23146 MB
+# Available Virtual  : 4046 MB
+#-----------------------------------------------------------
+source hsm_top_artix7.tcl -notrace

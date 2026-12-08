@@ -1,0 +1,173 @@
+# =============================================================================
+# CryptoUSB — .gitignore
+# Goal: commit ONLY the project source. Everything personal or generated
+# (Vivado output, logs with local paths, keys, encrypted/personal files,
+# Python env, OS/IDE files) stays on this machine.
+#
+# IMPORTANT: .gitignore only applies to files that are NOT already committed.
+# If a file was already tracked, remove it from git with:
+#     git rm -r --cached <path>
+# (that keeps the file on disk, just stops tracking it)
+# Verify what will be committed any time with:  git status --short
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# 1) PERSONAL DATA & SECRETS — never commit these
+# -----------------------------------------------------------------------------
+# Secrets / keys / credentials, in any folder
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.der
+credentials*
+secrets*
+*secret*
+keys/
+keyfile*
+*_key*.txt
+key*.txt
+config.local.*
+*.local
+local_settings.py
+personal/
+private/
+vault/
+secrets/
+
+# Files produced by hsm_host_app.py when encrypting/decrypting user files,
+# and files restored from them — these are YOUR files, not project source
+*.enc
+restored_*
+*_decrypted*
+
+# Personal documents dropped in the project root by mistake.
+# (Root-anchored only: a deliberate docs/ folder in the repo is NOT affected.
+#  If you want a PDF tracked, put it in docs/ instead of the root.)
+/*.pdf
+/*.docx
+/*.doc
+/*.xlsx
+/*.pptx
+/*.png
+/*.jpg
+/*.jpeg
+/*.gif
+/*.zip
+/*.7z
+/*.rar
+
+# Scratch / input / output folders for personal files
+/data/
+/inputs/
+/outputs/
+/input/
+/output/
+/files/
+/vault/
+
+# -----------------------------------------------------------------------------
+# 2) VIVADO PROJECT FILE
+#    CryptoUSB.xpr stores an absolute local path (e.g. C:/projects/...) and
+#    changes on every machine, so it is kept local. Recreate it from the
+#    sources + constraints using the steps in README.md ("Build the FPGA").
+#    If you DO want versioning it: delete the next line.
+# -----------------------------------------------------------------------------
+*.xpr
+*.xpr.bak
+
+# -----------------------------------------------------------------------------
+# 3) VIVADO GENERATED OUTPUT — regenerate with synthesis/implementation
+# -----------------------------------------------------------------------------
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/utils_1/
+*.srcs/sources_1/ip/*_sim_netlist.*
+*.srcs/sources_1/ip/*_stub.*
+.ipcache/
+webtalk_*/
+usage_statistics_webtalk*/
+*.dcp
+*.bit
+*.bin
+*.mcs
+*.prm
+*.ltx
+*.rpt
+*.rpx
+*.pb
+*.vds
+*.wdf
+*.lpr
+*.wpc
+vivado.log
+vivado.jou
+vivado*.backup.jou
+*.jou
+*.log
+dfx_runtime.txt
+reports/
+
+# -----------------------------------------------------------------------------
+# 4) PYTHON — host application (hsm_host_app.py)
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.eggs/
+*.egg-info/
+*.egg
+build/
+dist/
+sdist/
+wheels/
+
+# -----------------------------------------------------------------------------
+# 5) OS / EDITOR / IDE JUNK
+# -----------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+*.orig
+*.rej
+
+# -----------------------------------------------------------------------------
+# 6) HOUSEKEEPING
+# -----------------------------------------------------------------------------
+# Local shell / terminal history and machine-specific notes
+*.history
+notes.local.txt
+TODO.local.*
+
+# Never let git try to swallow its own guts
+.git/

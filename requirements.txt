@@ -1,0 +1,10 @@
+# CryptoUSB — Python host application (hsm_host_app.py) dependencies
+# Install with:  pip install -r requirements.txt
+#
+# Everything else the host app uses (tkinter, threading, time, os, secrets,
+# subprocess) is part of the Python standard library — tkinter ships with
+# the standard Windows Python installer, so it is not listed here.
+#
+# Tested with Python 3.14.5 + pyserial 3.5 on Windows.
+
+pyserial>=3.5,<4.0

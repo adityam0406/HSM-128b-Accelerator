@@ -1,0 +1,20 @@
+============================================================
+ CryptoUSB FPGA BUILD SUMMARY
+============================================================
+
+Project:
+C:/projects/CryptoUSB/CryptoUSB.xpr
+
+Synthesis Status:
+synth_design Complete!
+
+Implementation Status:
+write_bitstream Complete!
+
+Bitstream:
+C:/projects/CryptoUSB/CryptoUSB.runs/impl_1/CryptoUSB.bit
+
+Reports:
+C:/projects/CryptoUSB/reports
+
+============================================================
